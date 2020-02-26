@@ -1,4 +1,5 @@
 ### Login
+* WHOI VPN w/ DUO push
 * ssh drao@poseidon.whoi.edu
 * password
 
@@ -19,3 +20,5 @@
 ## Analyze Data
 * MMETSP Table: `https://github.com/johnsolk/MMETSP/blob/master/imicrobe/MMETSP_Table.csv`
 
+## Compile FASTA file from MMETSP ids
+* grep -w -A 2 -f  test.txt test.fa --no-group-separator
