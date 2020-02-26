@@ -15,3 +15,7 @@
 
 ## Download results to home computer from Poseidon:
 * scp username@poseidon:/file/to/send username@remote_2:/where/to/put
+
+## Analyze Data
+* MMETSP Table: `https://github.com/johnsolk/MMETSP/blob/master/imicrobe/MMETSP_Table.csv`
+
