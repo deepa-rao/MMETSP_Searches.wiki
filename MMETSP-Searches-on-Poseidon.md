@@ -16,7 +16,8 @@ Or, whatever you want to name your session. Hopefully this helps and more soon! 
 ### Search
 * home directory: /vortexfs1/home/username
 * initialize search
-    * module load bio, module load blast
+    * module load bio, module load blast, module load python3
+    * source activate drao <-- conda environment for consistent coding 
 * experiment directory /vortexfs1/home/username/mmetsp
 * create a fasta file of the sequence you wish to blast (ex. mete.fa)
 * search:
