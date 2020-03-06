@@ -3,6 +3,16 @@
 * ssh drao@poseidon.whoi.edu
 * password
 
+## Prevent getting booted off
+tmux new -s testsession
+
+(To leave, do Ctrl+b and then hit d). You don’t need to do anything fancy (though you can, if you want - tmux is great!). When you do eventually get booted (usually either because your computer was sleeping for a bit or because of the VPN, when off-campus), use:
+
+tmux attach-session -t testsession
+
+Or, whatever you want to name your session. Hopefully this helps and more soon! (Oh, and use conda install -c conda-forge tmux to install tmux if not already installed).
+
+
 ### Search
 * home directory: /vortexfs1/home/username
 * initialize search
