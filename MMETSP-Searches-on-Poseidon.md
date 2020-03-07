@@ -26,6 +26,8 @@ Or, whatever you want to name your session. Hopefully this helps and more soon! 
          * tblastn -query mete.fa -db /vortexfs1/omics/data/mmetsp/johnson/nt/MMETSP-combined.nt.fa -out mete2.out -outfmt=7 
 
 ## Download results to home computer from Poseidon:
+* scp user@server:/path/to/file.extension /Local/Target/Destination
+
 * scp username@poseidon:/file/to/send username@remote_2:/where/to/put
 
 ## Analyze Data
