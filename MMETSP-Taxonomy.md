@@ -1,0 +1,1 @@
+[Taxonomy Spreadsheet](https://github.com/johnsolk/MMETSP/blob/master/imicrobe/MMETSP_Table.csv)
