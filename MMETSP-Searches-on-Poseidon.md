@@ -36,6 +36,7 @@ Or, whatever you want to name your session. Hopefully this helps and more soon! 
 ## Compile FASTA file from MMETSP ids
 * grep -w -A 2 -f  test.txt test.fa --no-group-separator
 
+* [output file format](http://www.metagenomics.wiki/tools/blast/blastn-output-format-6)
 
 >Phaant1_scaffold_10_joined_exons
 DSDTSLFDMGLDSLGLAELVIQLEEVYGEGSLTVDDILAAPTLGEVASCLPGAAAAPAPVKAAPVKAAPSVVVATKPAAK
