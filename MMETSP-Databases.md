@@ -8,3 +8,9 @@ When no longer at WHOI, you can't access the MMETSP data on Poseidon. Instead, d
 > * `scp filename.txt username@eofe4.mit.edu:/directory/you/want/file/saved/`
 
 
+1. Open a new terminal tab for you local computer
+2. Login to FTP with <sftp drao@eofe4.mit.edu>
+3. Go to the server directory with your model output <cd nobackup1/username/gudruns/experiment_name/run>
+4. Make a local directory for the model output <lmkdir from_eofe>
+5. Go into the newly made directory <lcd from_eofe>
+6. Get all the output files and put them into the from_eofe directory <get -r output_filename> (e.g. dar1d_20161212_0001)
