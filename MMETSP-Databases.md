@@ -1,6 +1,6 @@
 ## Important Files
 * Fasta of all MMETSP peptides `CAM_P_0001000.pep.fa`
-
+* [Download more MMETSP](https://zenodo.org/record/251828#.X9Lt-elKjvU)
 
 When no longer at WHOI, you can't access the MMETSP data on Poseidon. Instead, download and transfer data to MIT nobackup1/drao/mmetsp (12/14/2020)
 
