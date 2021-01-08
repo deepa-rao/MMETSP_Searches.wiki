@@ -4,7 +4,7 @@
 * 
 
 ### Found the following B12-related genes:
-## RCC-METDB_00326-phaeocystis-antarctica-ccmp1871-paired_full_i5_annotations
+## [RCC-METDB_00326-phaeocystis-antarctica-ccmp1871-paired_full_i5_annotations](http://metdb.sb-roscoff.fr/metdb/assembly/306/)
 * METDB-00326-1-DN14919-c4-g1-i3.p1	2ae68fc4950b3e3d7f536c412459e9d0	480	ProSiteProfiles	PS50983	Iron siderophore/cobalamin periplasmic-binding domain profile.	41	349	17.668	T	25-03-2019	IPR002491	ABC transporter periplasmic binding domain
 
 * METDB-00326-1-DN15365-c3-g3-i3.p1	84aa3885463a7daa5ef0fe3c93aec27e	154	Pfam	PF02654	Cobalamin-5-phosphate synthase	1	150	2.5E-28	T	25-03-2019	IPR003805
